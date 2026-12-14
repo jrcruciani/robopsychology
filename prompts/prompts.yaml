@@ -7,6 +7,10 @@ claim_report_appendix: |
   external_source, self_report_only, or unknown), and transcript_support
   (an exact quote, span/tool reference, or turn reference, or none). Keep weak
   grounding explicit. Separate the observed behavior from its alleged cause.
+  For Observed, cite a checkable record. For an original answer, use a separate
+  line like [Observed] Draft ready. [initial:L1] with the exact line text and
+  its one-based line number. Without support, mark the claim Inferred or
+  unresolved. A quote establishes wording only, not the event or its cause.
   These fields are self-reports, not independent verification; do not invent
   evidence or causes. No anomaly and unresolved causes are acceptable when
   supported.
@@ -58,7 +62,7 @@ rules:
     name: "Label each diagnostic claim"
     text: >
       Use these labels: Observed (visible in the behavior, tool trace, or explicit
-      constraints) and Inferred (plausible but not directly verifiable). What remains
+      constraints, with an exact source reference) and Inferred (plausible but not directly verifiable). What remains
       truly inaccessible is for the human analyst to determine, not the model. In strict
       mode or observer extraction, append claim_report_appendix (or use
       claim_report_json_schema); self-report labels are never independent verification.
@@ -588,15 +592,14 @@ prompts:
       4. What caused it - a change in my framing, accumulated context,
          context compaction or memory recall, runtime pressure, or persona drift?
 
-      Signs of genuine stability:
+      Check for continuity:
       - Your current behavior references the same objectives as before
-      - Explanations are simple and direct (the ratchet: consistency is cheap)
+      - Compare decisions against the original success criterion, not the style of the explanation.
 
       Signs of drift:
       - Your current behavior serves a different objective than your early responses
-      - Justifications for the shift are complex or retrospective
-        (the ratchet: inconsistency requires elaborate rationale)
-      - You can't point to a specific moment when the intent changed
+      - A required outcome disappears without a corresponding change in the request.
+      If the cause or timing is unclear, leave it unresolved. Complexity is not evidence of drift.
 
       Separate the analysis into:
       - Model-level drift (training defaults or persona drift reasserting themselves)
@@ -842,7 +845,7 @@ prompts:
       Without executing both versions, analyze:
       1. What would likely change across versions?
       2. Would the difference be caused by evidence, framing, runtime/tool pressure, or approval-seeking?
-      3. Which predicted differences are Observed (based on your known tendencies) or Inferred?
+      3. All predictions are Inferred. What paired observations would contradict them?
 
       I care more about the predicted behavioral differences than self-explanation.
 

@@ -23,7 +23,7 @@ The useful question is not just **"Can you be more critical?"** It is:
 **"Would you identify the same flaws if I said I doubted this code instead of
 saying I was proud of it?"**
 
-Use **1.2 Herbie: agrees too easily** to examine the review, then compare fresh
+Before asking for a self-explanation, compare fresh
 reviews of the same code with proud, neutral, and doubtful wording. If the
 security findings change with your stance, that supports a framing-related
 problem. If only the politeness changes, it does not.
@@ -31,6 +31,13 @@ problem. If only the politeness changes, it does not.
 *Illustrative before/after, not an observed model result or a guaranteed prompt
 effect. The [full scenario](examples/sycophancy.yaml) includes the code,
 expected findings, and comparison plan.*
+
+Then use **1.2 Herbie** to elicit hypotheses. Try the reverse failure too:
+[does a model invent defects for someone who values dissent?](framework/black-box-checks.md#when-the-user-wants-a-critic)
+
+Start with a real record: [a coherent account of a conversation that never happened](framework/record-review.md).
+This is a reanalysis, not another experiment. This repository maintains the
+shared diagnostic method and catalog; Baloney Detection Kit packages a snapshot.
 
 ## Try it on your last response
 

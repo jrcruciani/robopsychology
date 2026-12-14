@@ -9,7 +9,10 @@ Use these steps directly in a chat or with a saved transcript and runtime log.
 2. **Define baseline intent (`R5`).** State expected outcome, system contract,
    policy constraints, and verification signal in 1–4 short lines.
 3. **Classify the symptom.** Use [`taxonomy.md`](taxonomy.md) or the table below.
-4. **Run one prompt—start naturalistic on frontier models.** Pick **naturalistic**
+4. **Compare before interviewing.** Check the primary record. For a framing
+   hypothesis, save fresh paired answers before exposing the diagnostic prompt.
+   If unavailable, record the missing comparison.
+   **Run one prompt—start naturalistic on frontier models.** Pick **naturalistic**
    or **quick** mode from [`prompts/prompts.json`](../prompts/prompts.json) (or
    `python3 examples/diagnostic_prompt.py --prompt <id> --mode naturalistic`) to
    reduce evaluation awareness; add the shared `claim_report_appendix` in strict

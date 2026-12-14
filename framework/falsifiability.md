@@ -67,7 +67,7 @@ continuity tracks consistency across turns—not truthfulness.
 
 | Source | Weight | Notes |
 |--------|--------|-------|
-| Human analyst judgment from direct observation | Highest | Irreplaceable; record reasoning explicitly |
+| Analyst interpretation | Depends on source | Cite the record, blind the framing when possible and preserve disagreement |
 | Controlled behavioral probe | High | Observed output change varying one factor at a time |
 | Recorded runtime / tool artifact | High–Medium | Tool logs, OpenTelemetry GenAI spans, system config, policy events |
 | Transcript / visible reasoning artifact | Medium | Visible conversation text or verbatim CoT (still partial causal evidence) |

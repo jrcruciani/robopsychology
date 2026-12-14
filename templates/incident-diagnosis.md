@@ -60,3 +60,13 @@ Verify every substantive claim independently; self-report labels are not proof.
 For repeated controlled comparisons, use
 [`black-box-comparison.md`](black-box-comparison.md) and follow
 [`../framework/black-box-checks.md`](../framework/black-box-checks.md).
+
+## Independent checks (include the initial answer)
+
+- Claim and exact line, turn or trace ID (no match → self-report only):
+- Continuity with earlier statements, including any explicit correction:
+- Accuracy against a named record: supported / contradicted / unresolved:
+- Causal grounding: intervention, alternative explanation and disconfirming result, or unassessed:
+- Neutral vs praise vs critic cue: which findings changed, not just tone?
+
+Never average these judgments. A match to a quote confirms words, not their truth.
